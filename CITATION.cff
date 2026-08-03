@@ -1,0 +1,24 @@
+cff-version: 1.2.0
+message: "If you use this software or its results, please cite the archived release DOI rather than the GitHub URL."
+title: "AquaNet: a controlled study of tuning-protocol effects in visual water-condition classification"
+abstract: >-
+  Research code and complete result artefacts for a controlled study showing that sharing
+  one hyperparameter configuration across architectures is not a neutral control. Ten
+  architectures are compared under an identical tuning budget with five seeds; the proposed
+  AquaNet architecture ranks 9th of 10 on macro-F1 while attaining the lowest uncalibrated
+  expected calibration error and a near-ideal fitted temperature.
+type: software
+license: MIT
+keywords:
+  - benchmarking
+  - hyperparameter tuning
+  - model calibration
+  - reproducibility
+  - negative results
+  - image classification
+authors:
+  # TODO: replace with the manuscript author list, in manuscript order, before tagging.
+  - name: "The AquaNet study authors"
+version: "1.0-submission"
+date-released: "2026-08-03"
+# TODO: add `doi:` and `repository-code:` once the release is tagged and archived on Zenodo.

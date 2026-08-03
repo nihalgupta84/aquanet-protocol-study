@@ -1,0 +1,26 @@
+# Never commit. D1 derives from a third-party Kaggle upload mixing real and AI-generated
+# imagery; redistributing it here would create a licensing problem. manifests/ carries the
+# file lists, MD5 and dimensions needed to rebuild the exact splits from the original source.
+data/
+# Belt and braces: never commit raw imagery from anywhere outside figures/.
+/data/**/*.jpg
+/data/**/*.jpeg
+/data/**/*.png
+
+# Checkpoints are large and they encode the training images.
+checkpoints/
+*.pth
+*.pt
+*.ckpt
+*.safetensors
+
+# Local runtime noise
+logs/
+wandb/
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+.DS_Store
+.venv/
+venv/
+*.egg-info/

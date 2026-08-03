@@ -1,0 +1,48 @@
+# Two environments, because they have different reproducibility guarantees.
+#
+# ---------------------------------------------------------------------------
+# ANALYSIS ONLY -- exact pins, verified.
+# ---------------------------------------------------------------------------
+# These versions were used to regenerate every file in figures/ and tables/ from the JSONs
+# in results/, and the output matched the manuscript's tables to the last decimal. They need
+# no GPU and no images. If you only want to check the paper's arithmetic, install these:
+#
+#     pip install -r requirements.txt --no-deps  # or just the block below
+#
+numpy==2.4.6
+scipy==1.17.1
+scikit-learn==1.8.0
+matplotlib==3.10.9
+pandas==3.0.3
+pillow==10.4.0
+joblib==1.5.3
+
+# Needed only by scripts/classical_benchmark.py (which also needs the images):
+scikit-image==0.26.0
+xgboost==3.3.0
+opencv-python-headless==4.11.0.86
+
+# ---------------------------------------------------------------------------
+# TRAINING -- partially recoverable.
+# ---------------------------------------------------------------------------
+# Every run record in results/runs/ carries an `env` block. It pins the following exactly:
+#
+#     python  3.10.20
+#     torch   2.6.0+cu124   (CUDA 12.4)
+#     GPU     NVIDIA A100-SXM4-40GB, MIG 7g.40gb
+#
+# It does NOT record the torchvision or timm versions used for training. Those are given
+# below as lower bounds rather than exact pins, because writing a pin we did not observe
+# would be a fabricated claim about the environment. Anyone reproducing the training runs
+# should expect small numeric drift from a different torchvision/timm pair; the protocol
+# conclusions do not depend on it, but individual seed results may differ in the fourth
+# decimal.
+#
+torch==2.6.0
+torchvision>=0.21.0          # exact training version not recorded
+timm>=0.9.0                  # exact training version not recorded
+
+# Optional. Install ONLY if you intend to report GFLOPs: `evaluate.py --task complexity`
+# writes `gflops: null` plus a `gflops_note` when fvcore is missing, and the paper omits the
+# column rather than printing nulls or analytic estimates.
+# fvcore>=0.1.5

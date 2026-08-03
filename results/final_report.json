@@ -1,0 +1,1034 @@
+{
+  "summary": [
+    {
+      "config": "swin_tiny",
+      "n_seeds": 5,
+      "seeds": [
+        7,
+        21,
+        42,
+        1337,
+        2024
+      ],
+      "val_macro_f1_mean": 0.9163875576916902,
+      "test_acc_mean": 0.9283372365339579,
+      "test_acc_sd": 0.008213432279508291,
+      "test_acc_ci95": [
+        0.9181389133708078,
+        0.9385355596971081
+      ],
+      "test_macro_f1_mean": 0.9053017819241674,
+      "test_macro_f1_sd": 0.009443357666952791,
+      "test_macro_f1_ci95": [
+        0.8935763046869507,
+        0.9170272591613842
+      ],
+      "ece_mean": 0.052781598269939424,
+      "params_m": 27.524737
+    },
+    {
+      "config": "deit_small",
+      "n_seeds": 5,
+      "seeds": [
+        7,
+        21,
+        42,
+        1337,
+        2024
+      ],
+      "val_macro_f1_mean": 0.9160144604216761,
+      "test_acc_mean": 0.9161592505854801,
+      "test_acc_sd": 0.0053404001175603715,
+      "test_acc_ci95": [
+        0.9095282680235022,
+        0.922790233147458
+      ],
+      "test_macro_f1_mean": 0.8870544880529154,
+      "test_macro_f1_sd": 0.007688480143066963,
+      "test_macro_f1_ci95": [
+        0.8775079790583646,
+        0.8966009970474662
+      ],
+      "ece_mean": 0.06210839822888374,
+      "params_m": 21.668359
+    },
+    {
+      "config": "convnext_tiny",
+      "n_seeds": 5,
+      "seeds": [
+        7,
+        21,
+        42,
+        1337,
+        2024
+      ],
+      "val_macro_f1_mean": 0.9131761489523276,
+      "test_acc_mean": 0.9161592505854801,
+      "test_acc_sd": 0.007103396200516683,
+      "test_acc_ci95": [
+        0.9073392192583212,
+        0.924979281912639
+      ],
+      "test_macro_f1_mean": 0.8851289274011627,
+      "test_macro_f1_sd": 0.01020363431680439,
+      "test_macro_f1_ci95": [
+        0.8724594420191502,
+        0.8977984127831752
+      ],
+      "ece_mean": 0.060481131076812744,
+      "params_m": 27.825511
+    },
+    {
+      "config": "resnet50",
+      "n_seeds": 5,
+      "seeds": [
+        7,
+        21,
+        42,
+        1337,
+        2024
+      ],
+      "val_macro_f1_mean": 0.9068917826117129,
+      "test_acc_mean": 0.9086651053864168,
+      "test_acc_sd": 0.012502433550387966,
+      "test_acc_ci95": [
+        0.8931412837569651,
+        0.9241889270158684
+      ],
+      "test_macro_f1_mean": 0.8797619426689943,
+      "test_macro_f1_sd": 0.015150459897439931,
+      "test_macro_f1_ci95": [
+        0.8609501620581133,
+        0.8985737232798754
+      ],
+      "ece_mean": 0.0643467903137207,
+      "params_m": 23.522375
+    },
+    {
+      "config": "densenet121",
+      "n_seeds": 5,
+      "seeds": [
+        7,
+        21,
+        42,
+        1337,
+        2024
+      ],
+      "val_macro_f1_mean": 0.9008604636229183,
+      "test_acc_mean": 0.9063231850117095,
+      "test_acc_sd": 0.011591914445681119,
+      "test_acc_ci95": [
+        0.8919299221742492,
+        0.9207164478491698
+      ],
+      "test_macro_f1_mean": 0.8750954631270386,
+      "test_macro_f1_sd": 0.01397765970629059,
+      "test_macro_f1_ci95": [
+        0.8577399062905942,
+        0.892451019963483
+      ],
+      "ece_mean": 0.060287583619356155,
+      "params_m": 6.961031
+    },
+    {
+      "config": "aquanet[hier_tf,msrb=on,csab=off]",
+      "n_seeds": 5,
+      "seeds": [
+        7,
+        21,
+        42,
+        1337,
+        2024
+      ],
+      "val_macro_f1_mean": 0.9020071217475308,
+      "test_acc_mean": 0.9039812646370023,
+      "test_acc_sd": 0.00936768149882905,
+      "test_acc_ci95": [
+        0.8923497517732668,
+        0.9156127775007379
+      ],
+      "test_macro_f1_mean": 0.8716155586132865,
+      "test_macro_f1_sd": 0.0126562905737726,
+      "test_macro_f1_ci95": [
+        0.8559006982570274,
+        0.8873304189695457
+      ],
+      "ece_mean": 0.06919474303722381,
+      "params_m": 10.500238
+    },
+    {
+      "config": "aquanet[flat,msrb=off,csab=off]",
+      "n_seeds": 5,
+      "seeds": [
+        7,
+        21,
+        42,
+        1337,
+        2024
+      ],
+      "val_macro_f1_mean": 0.8995713471442617,
+      "test_acc_mean": 0.9030444964871196,
+      "test_acc_sd": 0.006947258535921003,
+      "test_acc_ci95": [
+        0.8944183356768527,
+        0.9116706572973865
+      ],
+      "test_macro_f1_mean": 0.8700714254391035,
+      "test_macro_f1_sd": 0.006862777730788905,
+      "test_macro_f1_ci95": [
+        0.8615501614031085,
+        0.8785926894750986
+      ],
+      "ece_mean": 0.03970123939216137,
+      "params_m": 7.614606
+    },
+    {
+      "config": "efficientnet_b0",
+      "n_seeds": 5,
+      "seeds": [
+        7,
+        21,
+        42,
+        1337,
+        2024
+      ],
+      "val_macro_f1_mean": 0.8925408934272498,
+      "test_acc_mean": 0.8964871194379391,
+      "test_acc_sd": 0.00606191058807719,
+      "test_acc_ci95": [
+        0.8889602633003935,
+        0.9040139755754848
+      ],
+      "test_macro_f1_mean": 0.8668399360217401,
+      "test_macro_f1_sd": 0.007150935863279346,
+      "test_macro_f1_ci95": [
+        0.857960876406842,
+        0.8757189956366382
+      ],
+      "ece_mean": 0.07681312263011933,
+      "params_m": 4.016515
+    },
+    {
+      "config": "aquanet[flat,msrb=on,csab=on]",
+      "n_seeds": 5,
+      "seeds": [
+        7,
+        21,
+        42,
+        1337,
+        2024
+      ],
+      "val_macro_f1_mean": 0.8997866625138954,
+      "test_acc_mean": 0.8978922716627634,
+      "test_acc_sd": 0.012891202758335269,
+      "test_acc_ci95": [
+        0.8818857293041935,
+        0.9138988140213333
+      ],
+      "test_macro_f1_mean": 0.8660613793475751,
+      "test_macro_f1_sd": 0.016524020646373365,
+      "test_macro_f1_ci95": [
+        0.8455440978053976,
+        0.8865786608897526
+      ],
+      "ece_mean": 0.0697222575545311,
+      "params_m": 10.533104
+    },
+    {
+      "config": "mobilenetv2",
+      "n_seeds": 5,
+      "seeds": [
+        7,
+        21,
+        42,
+        1337,
+        2024
+      ],
+      "val_macro_f1_mean": 0.884905999999732,
+      "test_acc_mean": 0.8814988290398127,
+      "test_acc_sd": 0.015935387200191116,
+      "test_acc_ci95": [
+        0.8617124324558983,
+        0.901285225623727
+      ],
+      "test_macro_f1_mean": 0.842490786098155,
+      "test_macro_f1_sd": 0.020510596324464166,
+      "test_macro_f1_ci95": [
+        0.8170235170603773,
+        0.8679580551359326
+      ],
+      "ece_mean": 0.08832839131355286,
+      "params_m": 2.232839
+    }
+  ],
+  "selected": "swin_tiny",
+  "paired_seed_tests": [
+    {
+      "vs": "deit_small",
+      "metric": "accuracy",
+      "n_seeds": 5,
+      "seeds": [
+        7,
+        21,
+        42,
+        1337,
+        2024
+      ],
+      "mean_diff": 0.012177985948477766,
+      "wins": 5,
+      "lower_is_better": false,
+      "favours": "selected",
+      "cohens_dz": 1.1569848146739605,
+      "paired_t_p": 0.060869944096594755,
+      "wilcoxon_p": null,
+      "wilcoxon_note": "not reportable at n=5; min attainable two-sided p is 0.062",
+      "paired_t_p_holm": 0.18260983228978428,
+      "holm_family": "accuracy (9 comparisons)"
+    },
+    {
+      "vs": "deit_small",
+      "metric": "macro_f1",
+      "n_seeds": 5,
+      "seeds": [
+        7,
+        21,
+        42,
+        1337,
+        2024
+      ],
+      "mean_diff": 0.01824729387125208,
+      "wins": 5,
+      "lower_is_better": false,
+      "favours": "selected",
+      "cohens_dz": 1.30550267615019,
+      "paired_t_p": 0.043278370025173596,
+      "wilcoxon_p": null,
+      "wilcoxon_note": "not reportable at n=5; min attainable two-sided p is 0.062",
+      "paired_t_p_holm": 0.1298351100755208,
+      "holm_family": "macro_f1 (9 comparisons)"
+    },
+    {
+      "vs": "deit_small",
+      "metric": "ece_15bin",
+      "n_seeds": 5,
+      "seeds": [
+        7,
+        21,
+        42,
+        1337,
+        2024
+      ],
+      "mean_diff": -0.00932679995894432,
+      "wins": 4,
+      "lower_is_better": true,
+      "favours": "selected",
+      "cohens_dz": -1.0645930226417073,
+      "paired_t_p": 0.07594775537535453,
+      "wilcoxon_p": null,
+      "wilcoxon_note": "not reportable at n=5; min attainable two-sided p is 0.062",
+      "paired_t_p_holm": 0.31136331765707775,
+      "holm_family": "ece_15bin (9 comparisons)"
+    },
+    {
+      "vs": "convnext_tiny",
+      "metric": "accuracy",
+      "n_seeds": 5,
+      "seeds": [
+        7,
+        21,
+        42,
+        1337,
+        2024
+      ],
+      "mean_diff": 0.012177985948477766,
+      "wins": 4,
+      "lower_is_better": false,
+      "favours": "selected",
+      "cohens_dz": 0.8827517887045572,
+      "paired_t_p": 0.11963495117254042,
+      "wilcoxon_p": null,
+      "wilcoxon_note": "not reportable at n=5; min attainable two-sided p is 0.062",
+      "paired_t_p_holm": 0.19279387577828055,
+      "holm_family": "accuracy (9 comparisons)"
+    },
+    {
+      "vs": "convnext_tiny",
+      "metric": "macro_f1",
+      "n_seeds": 5,
+      "seeds": [
+        7,
+        21,
+        42,
+        1337,
+        2024
+      ],
+      "mean_diff": 0.020172854523004567,
+      "wins": 5,
+      "lower_is_better": false,
+      "favours": "selected",
+      "cohens_dz": 1.2238783834487383,
+      "paired_t_p": 0.052083498482053486,
+      "wilcoxon_p": null,
+      "wilcoxon_note": "not reportable at n=5; min attainable two-sided p is 0.062",
+      "paired_t_p_holm": 0.1298351100755208,
+      "holm_family": "macro_f1 (9 comparisons)"
+    },
+    {
+      "vs": "convnext_tiny",
+      "metric": "ece_15bin",
+      "n_seeds": 5,
+      "seeds": [
+        7,
+        21,
+        42,
+        1337,
+        2024
+      ],
+      "mean_diff": -0.007699532806873322,
+      "wins": 3,
+      "lower_is_better": true,
+      "favours": "selected",
+      "cohens_dz": -0.4094052619362101,
+      "paired_t_p": 0.4117469106048654,
+      "wilcoxon_p": null,
+      "wilcoxon_note": "not reportable at n=5; min attainable two-sided p is 0.062",
+      "paired_t_p_holm": 0.6869895087591352,
+      "holm_family": "ece_15bin (9 comparisons)"
+    },
+    {
+      "vs": "resnet50",
+      "metric": "accuracy",
+      "n_seeds": 5,
+      "seeds": [
+        7,
+        21,
+        42,
+        1337,
+        2024
+      ],
+      "mean_diff": 0.019672131147541006,
+      "wins": 4,
+      "lower_is_better": false,
+      "favours": "selected",
+      "cohens_dz": 0.9680143556934915,
+      "paired_t_p": 0.09639693788914028,
+      "wilcoxon_p": null,
+      "wilcoxon_note": "not reportable at n=5; min attainable two-sided p is 0.062",
+      "paired_t_p_holm": 0.19279387577828055,
+      "holm_family": "accuracy (9 comparisons)"
+    },
+    {
+      "vs": "resnet50",
+      "metric": "macro_f1",
+      "n_seeds": 5,
+      "seeds": [
+        7,
+        21,
+        42,
+        1337,
+        2024
+      ],
+      "mean_diff": 0.02553983925517298,
+      "wins": 4,
+      "lower_is_better": false,
+      "favours": "selected",
+      "cohens_dz": 1.1491168219061951,
+      "paired_t_p": 0.06201134072618106,
+      "wilcoxon_p": null,
+      "wilcoxon_note": "not reportable at n=5; min attainable two-sided p is 0.062",
+      "paired_t_p_holm": 0.1298351100755208,
+      "holm_family": "macro_f1 (9 comparisons)"
+    },
+    {
+      "vs": "resnet50",
+      "metric": "ece_15bin",
+      "n_seeds": 5,
+      "seeds": [
+        7,
+        21,
+        42,
+        1337,
+        2024
+      ],
+      "mean_diff": -0.01156519204378128,
+      "wins": 4,
+      "lower_is_better": true,
+      "favours": "selected",
+      "cohens_dz": -0.8109112192881485,
+      "paired_t_p": 0.14400175749928365,
+      "wilcoxon_p": null,
+      "wilcoxon_note": "not reportable at n=5; min attainable two-sided p is 0.062",
+      "paired_t_p_holm": 0.4320052724978509,
+      "holm_family": "ece_15bin (9 comparisons)"
+    },
+    {
+      "vs": "densenet121",
+      "metric": "accuracy",
+      "n_seeds": 5,
+      "seeds": [
+        7,
+        21,
+        42,
+        1337,
+        2024
+      ],
+      "mean_diff": 0.02201405152224827,
+      "wins": 4,
+      "lower_is_better": false,
+      "favours": "selected",
+      "cohens_dz": 1.3060595337853118,
+      "paired_t_p": 0.04322454698043618,
+      "wilcoxon_p": null,
+      "wilcoxon_note": "not reportable at n=5; min attainable two-sided p is 0.062",
+      "paired_t_p_holm": 0.17289818792174472,
+      "holm_family": "accuracy (9 comparisons)"
+    },
+    {
+      "vs": "densenet121",
+      "metric": "macro_f1",
+      "n_seeds": 5,
+      "seeds": [
+        7,
+        21,
+        42,
+        1337,
+        2024
+      ],
+      "mean_diff": 0.030206318797128828,
+      "wins": 5,
+      "lower_is_better": false,
+      "favours": "selected",
+      "cohens_dz": 1.6540191178187782,
+      "paired_t_p": 0.020862817479005515,
+      "wilcoxon_p": null,
+      "wilcoxon_note": "not reportable at n=5; min attainable two-sided p is 0.062",
+      "paired_t_p_holm": 0.09710772010470148,
+      "holm_family": "macro_f1 (9 comparisons)"
+    },
+    {
+      "vs": "densenet121",
+      "metric": "ece_15bin",
+      "n_seeds": 5,
+      "seeds": [
+        7,
+        21,
+        42,
+        1337,
+        2024
+      ],
+      "mean_diff": -0.007505985349416733,
+      "wins": 4,
+      "lower_is_better": true,
+      "favours": "selected",
+      "cohens_dz": -0.48008186392217683,
+      "paired_t_p": 0.3434947543795676,
+      "wilcoxon_p": null,
+      "wilcoxon_note": "not reportable at n=5; min attainable two-sided p is 0.062",
+      "paired_t_p_holm": 0.6869895087591352,
+      "holm_family": "ece_15bin (9 comparisons)"
+    },
+    {
+      "vs": "aquanet[hier_tf,msrb=on,csab=off]",
+      "metric": "accuracy",
+      "n_seeds": 5,
+      "seeds": [
+        7,
+        21,
+        42,
+        1337,
+        2024
+      ],
+      "mean_diff": 0.02435597189695553,
+      "wins": 5,
+      "lower_is_better": false,
+      "favours": "selected",
+      "cohens_dz": 1.7504349924774465,
+      "paired_t_p": 0.01733385601404593,
+      "wilcoxon_p": null,
+      "wilcoxon_note": "not reportable at n=5; min attainable two-sided p is 0.062",
+      "paired_t_p_holm": 0.08666928007022964,
+      "holm_family": "accuracy (9 comparisons)"
+    },
+    {
+      "vs": "aquanet[hier_tf,msrb=on,csab=off]",
+      "metric": "macro_f1",
+      "n_seeds": 5,
+      "seeds": [
+        7,
+        21,
+        42,
+        1337,
+        2024
+      ],
+      "mean_diff": 0.03368622331088082,
+      "wins": 5,
+      "lower_is_better": false,
+      "favours": "selected",
+      "cohens_dz": 1.6908476806082338,
+      "paired_t_p": 0.019421544020940297,
+      "wilcoxon_p": null,
+      "wilcoxon_note": "not reportable at n=5; min attainable two-sided p is 0.062",
+      "paired_t_p_holm": 0.09710772010470148,
+      "holm_family": "macro_f1 (9 comparisons)"
+    },
+    {
+      "vs": "aquanet[hier_tf,msrb=on,csab=off]",
+      "metric": "ece_15bin",
+      "n_seeds": 5,
+      "seeds": [
+        7,
+        21,
+        42,
+        1337,
+        2024
+      ],
+      "mean_diff": -0.016413144767284393,
+      "wins": 5,
+      "lower_is_better": true,
+      "favours": "selected",
+      "cohens_dz": -2.755023224865306,
+      "paired_t_p": 0.0035239185195087576,
+      "wilcoxon_p": null,
+      "wilcoxon_note": "not reportable at n=5; min attainable two-sided p is 0.062",
+      "paired_t_p_holm": 0.024667429636561305,
+      "holm_family": "ece_15bin (9 comparisons)"
+    },
+    {
+      "vs": "aquanet[flat,msrb=off,csab=off]",
+      "metric": "accuracy",
+      "n_seeds": 5,
+      "seeds": [
+        7,
+        21,
+        42,
+        1337,
+        2024
+      ],
+      "mean_diff": 0.025292740046838437,
+      "wins": 5,
+      "lower_is_better": false,
+      "favours": "selected",
+      "cohens_dz": 4.523622209550312,
+      "paired_t_p": 0.0005376321127227985,
+      "wilcoxon_p": null,
+      "wilcoxon_note": "not reportable at n=5; min attainable two-sided p is 0.062",
+      "paired_t_p_holm": 0.004301056901782388,
+      "holm_family": "accuracy (9 comparisons)"
+    },
+    {
+      "vs": "aquanet[flat,msrb=off,csab=off]",
+      "metric": "macro_f1",
+      "n_seeds": 5,
+      "seeds": [
+        7,
+        21,
+        42,
+        1337,
+        2024
+      ],
+      "mean_diff": 0.035230356485063674,
+      "wins": 5,
+      "lower_is_better": false,
+      "favours": "selected",
+      "cohens_dz": 3.292975217744452,
+      "paired_t_p": 0.001812417152157227,
+      "wilcoxon_p": null,
+      "wilcoxon_note": "not reportable at n=5; min attainable two-sided p is 0.062",
+      "paired_t_p_holm": 0.010874502912943361,
+      "holm_family": "macro_f1 (9 comparisons)"
+    },
+    {
+      "vs": "aquanet[flat,msrb=off,csab=off]",
+      "metric": "ece_15bin",
+      "n_seeds": 5,
+      "seeds": [
+        7,
+        21,
+        42,
+        1337,
+        2024
+      ],
+      "mean_diff": 0.013080358877778054,
+      "wins": 1,
+      "lower_is_better": true,
+      "favours": "other",
+      "cohens_dz": 1.147338790484997,
+      "paired_t_p": 0.06227266353141555,
+      "wilcoxon_p": null,
+      "wilcoxon_note": "not reportable at n=5; min attainable two-sided p is 0.062",
+      "paired_t_p_holm": 0.31136331765707775,
+      "holm_family": "ece_15bin (9 comparisons)"
+    },
+    {
+      "vs": "efficientnet_b0",
+      "metric": "accuracy",
+      "n_seeds": 5,
+      "seeds": [
+        7,
+        21,
+        42,
+        1337,
+        2024
+      ],
+      "mean_diff": 0.031850117096018773,
+      "wins": 5,
+      "lower_is_better": false,
+      "favours": "selected",
+      "cohens_dz": 5.418369695649251,
+      "paired_t_p": 0.0002662356168207996,
+      "wilcoxon_p": null,
+      "wilcoxon_note": "not reportable at n=5; min attainable two-sided p is 0.062",
+      "paired_t_p_holm": 0.002396120551387196,
+      "holm_family": "accuracy (9 comparisons)"
+    },
+    {
+      "vs": "efficientnet_b0",
+      "metric": "macro_f1",
+      "n_seeds": 5,
+      "seeds": [
+        7,
+        21,
+        42,
+        1337,
+        2024
+      ],
+      "mean_diff": 0.03846184590242718,
+      "wins": 5,
+      "lower_is_better": false,
+      "favours": "selected",
+      "cohens_dz": 5.16469041197178,
+      "paired_t_p": 0.000321093359933317,
+      "wilcoxon_p": null,
+      "wilcoxon_note": "not reportable at n=5; min attainable two-sided p is 0.062",
+      "paired_t_p_holm": 0.0028898402393998527,
+      "holm_family": "macro_f1 (9 comparisons)"
+    },
+    {
+      "vs": "efficientnet_b0",
+      "metric": "ece_15bin",
+      "n_seeds": 5,
+      "seeds": [
+        7,
+        21,
+        42,
+        1337,
+        2024
+      ],
+      "mean_diff": -0.024031524360179902,
+      "wins": 5,
+      "lower_is_better": true,
+      "favours": "selected",
+      "cohens_dz": -3.399958116638178,
+      "paired_t_p": 0.0016062520850988497,
+      "wilcoxon_p": null,
+      "wilcoxon_note": "not reportable at n=5; min attainable two-sided p is 0.062",
+      "paired_t_p_holm": 0.012850016680790798,
+      "holm_family": "ece_15bin (9 comparisons)"
+    },
+    {
+      "vs": "aquanet[flat,msrb=on,csab=on]",
+      "metric": "accuracy",
+      "n_seeds": 5,
+      "seeds": [
+        7,
+        21,
+        42,
+        1337,
+        2024
+      ],
+      "mean_diff": 0.030444964871194413,
+      "wins": 5,
+      "lower_is_better": false,
+      "favours": "selected",
+      "cohens_dz": 3.8334908600273256,
+      "paired_t_p": 0.0010172383354230617,
+      "wilcoxon_p": null,
+      "wilcoxon_note": "not reportable at n=5; min attainable two-sided p is 0.062",
+      "paired_t_p_holm": 0.00610343001253837,
+      "holm_family": "accuracy (9 comparisons)"
+    },
+    {
+      "vs": "aquanet[flat,msrb=on,csab=on]",
+      "metric": "macro_f1",
+      "n_seeds": 5,
+      "seeds": [
+        7,
+        21,
+        42,
+        1337,
+        2024
+      ],
+      "mean_diff": 0.03924040257659236,
+      "wins": 5,
+      "lower_is_better": false,
+      "favours": "selected",
+      "cohens_dz": 4.536757489581882,
+      "paired_t_p": 0.0005316257252154541,
+      "wilcoxon_p": null,
+      "wilcoxon_note": "not reportable at n=5; min attainable two-sided p is 0.062",
+      "paired_t_p_holm": 0.004253005801723633,
+      "holm_family": "macro_f1 (9 comparisons)"
+    },
+    {
+      "vs": "aquanet[flat,msrb=on,csab=on]",
+      "metric": "ece_15bin",
+      "n_seeds": 5,
+      "seeds": [
+        7,
+        21,
+        42,
+        1337,
+        2024
+      ],
+      "mean_diff": -0.016940659284591673,
+      "wins": 5,
+      "lower_is_better": true,
+      "favours": "selected",
+      "cohens_dz": -1.317864882971919,
+      "paired_t_p": 0.04210167197330054,
+      "wilcoxon_p": null,
+      "wilcoxon_note": "not reportable at n=5; min attainable two-sided p is 0.062",
+      "paired_t_p_holm": 0.25261003183980324,
+      "holm_family": "ece_15bin (9 comparisons)"
+    },
+    {
+      "vs": "mobilenetv2",
+      "metric": "accuracy",
+      "n_seeds": 5,
+      "seeds": [
+        7,
+        21,
+        42,
+        1337,
+        2024
+      ],
+      "mean_diff": 0.04683840749414525,
+      "wins": 5,
+      "lower_is_better": false,
+      "favours": "selected",
+      "cohens_dz": 4.216370213557839,
+      "paired_t_p": 0.0007056129425387876,
+      "wilcoxon_p": null,
+      "wilcoxon_note": "not reportable at n=5; min attainable two-sided p is 0.062",
+      "paired_t_p_holm": 0.004939290597771513,
+      "holm_family": "accuracy (9 comparisons)"
+    },
+    {
+      "vs": "mobilenetv2",
+      "metric": "macro_f1",
+      "n_seeds": 5,
+      "seeds": [
+        7,
+        21,
+        42,
+        1337,
+        2024
+      ],
+      "mean_diff": 0.06281099582601242,
+      "wins": 5,
+      "lower_is_better": false,
+      "favours": "selected",
+      "cohens_dz": 4.038827784390601,
+      "paired_t_p": 0.0008327211557896162,
+      "wilcoxon_p": null,
+      "wilcoxon_note": "not reportable at n=5; min attainable two-sided p is 0.062",
+      "paired_t_p_holm": 0.005829048090527313,
+      "holm_family": "macro_f1 (9 comparisons)"
+    },
+    {
+      "vs": "mobilenetv2",
+      "metric": "ece_15bin",
+      "n_seeds": 5,
+      "seeds": [
+        7,
+        21,
+        42,
+        1337,
+        2024
+      ],
+      "mean_diff": -0.03554679304361343,
+      "wins": 5,
+      "lower_is_better": true,
+      "favours": "selected",
+      "cohens_dz": -4.328880405752787,
+      "paired_t_p": 0.0006374159754740377,
+      "wilcoxon_p": null,
+      "wilcoxon_note": "not reportable at n=5; min attainable two-sided p is 0.062",
+      "paired_t_p_holm": 0.00573674377926634,
+      "holm_family": "ece_15bin (9 comparisons)"
+    }
+  ],
+  "prediction_level_tests": [
+    {
+      "vs": "deit_small",
+      "seed": 7,
+      "mcnemar": {
+        "n01_b_only": 10,
+        "n10_a_only": 11,
+        "p": 1.0
+      },
+      "bootstrap": {
+        "metric": "macro_f1",
+        "mean_diff": 0.009756659296407849,
+        "ci95": [
+          -0.01539860291181521,
+          0.035375935635355155
+        ],
+        "p_two_sided": 0.4478,
+        "n_boot": 10000
+      }
+    },
+    {
+      "vs": "convnext_tiny",
+      "seed": 7,
+      "mcnemar": {
+        "n01_b_only": 11,
+        "n10_a_only": 8,
+        "p": 0.6476058959960938
+      },
+      "bootstrap": {
+        "metric": "macro_f1",
+        "mean_diff": 0.001743130671498804,
+        "ci95": [
+          -0.02287610884729853,
+          0.026665864550944
+        ],
+        "p_two_sided": 0.8918,
+        "n_boot": 10000
+      }
+    },
+    {
+      "vs": "resnet50",
+      "seed": 7,
+      "mcnemar": {
+        "n01_b_only": 12,
+        "n10_a_only": 8,
+        "p": 0.5034446716308594
+      },
+      "bootstrap": {
+        "metric": "macro_f1",
+        "mean_diff": -0.004011715365440012,
+        "ci95": [
+          -0.027895611343408885,
+          0.01994905134789444
+        ],
+        "p_two_sided": 0.749,
+        "n_boot": 10000
+      }
+    },
+    {
+      "vs": "densenet121",
+      "seed": 7,
+      "mcnemar": {
+        "n01_b_only": 13,
+        "n10_a_only": 11,
+        "p": 0.8388197422027588
+      },
+      "bootstrap": {
+        "metric": "macro_f1",
+        "mean_diff": 0.0046455320655231025,
+        "ci95": [
+          -0.022437920221223862,
+          0.033202813518864845
+        ],
+        "p_two_sided": 0.7468,
+        "n_boot": 10000
+      }
+    },
+    {
+      "vs": "aquanet[hier_tf,msrb=on,csab=off]",
+      "seed": 7,
+      "mcnemar": {
+        "n01_b_only": 9,
+        "n10_a_only": 17,
+        "p": 0.16863754391670227
+      },
+      "bootstrap": {
+        "metric": "macro_f1",
+        "mean_diff": 0.029964526241487356,
+        "ci95": [
+          0.004179105947052559,
+          0.05764987080639733
+        ],
+        "p_two_sided": 0.0258,
+        "n_boot": 10000
+      }
+    },
+    {
+      "vs": "aquanet[flat,msrb=off,csab=off]",
+      "seed": 7,
+      "mcnemar": {
+        "n01_b_only": 6,
+        "n10_a_only": 17,
+        "p": 0.03468966484069824
+      },
+      "bootstrap": {
+        "metric": "macro_f1",
+        "mean_diff": 0.0368549805903065,
+        "ci95": [
+          0.008521415936853158,
+          0.06615169041105727
+        ],
+        "p_two_sided": 0.01,
+        "n_boot": 10000
+      }
+    },
+    {
+      "vs": "efficientnet_b0",
+      "seed": 7,
+      "mcnemar": {
+        "n01_b_only": 7,
+        "n10_a_only": 20,
+        "p": 0.0191572904586792
+      },
+      "bootstrap": {
+        "metric": "macro_f1",
+        "mean_diff": 0.0438826697623078,
+        "ci95": [
+          0.01567553840014149,
+          0.07433504508527673
+        ],
+        "p_two_sided": 0.0024,
+        "n_boot": 10000
+      }
+    },
+    {
+      "vs": "aquanet[flat,msrb=on,csab=on]",
+      "seed": 7,
+      "mcnemar": {
+        "n01_b_only": 10,
+        "n10_a_only": 21,
+        "p": 0.07075554598122835
+      },
+      "bootstrap": {
+        "metric": "macro_f1",
+        "mean_diff": 0.03868961733024696,
+        "ci95": [
+          0.007688024124276386,
+          0.0705815784802887
+        ],
+        "p_two_sided": 0.0142,
+        "n_boot": 10000
+      }
+    },
+    {
+      "vs": "mobilenetv2",
+      "seed": 7,
+      "mcnemar": {
+        "n01_b_only": 11,
+        "n10_a_only": 31,
+        "p": 0.002887247974285856
+      },
+      "bootstrap": {
+        "metric": "macro_f1",
+        "mean_diff": 0.0704168330204053,
+        "ci95": [
+          0.03195375887181021,
+          0.10921591748336269
+        ],
+        "p_two_sided": 0.0002,
+        "n_boot": 10000
+      }
+    }
+  ]
+}
