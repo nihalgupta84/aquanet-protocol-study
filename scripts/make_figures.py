@@ -56,10 +56,16 @@ def hue(name):
     return AQUA if D.is_aquanet(name) else BASE
 
 
+# Suppresses the embedded PDF CreationDate. Without it every regeneration produces a
+# different file even when the plotted numbers are identical, so `git status` after a rerun
+# stops being a signal that something actually changed.
+DETERMINISTIC = {'CreationDate': None}
+
+
 def save(name):
     OUT.mkdir(parents=True, exist_ok=True)
     plt.tight_layout()
-    plt.savefig(OUT / name, bbox_inches='tight')
+    plt.savefig(OUT / name, bbox_inches='tight', metadata=DETERMINISTIC)
     plt.close()
     print(f'  {name}')
 
@@ -369,7 +375,7 @@ def fig_confusion():
     fig.colorbar(im, ax=axes, fraction=0.02, pad=0.02,
                  label='Row-normalised rate').ax.tick_params(labelsize=5.5)
     OUT.mkdir(parents=True, exist_ok=True)
-    plt.savefig(OUT / 'confusion.pdf', bbox_inches='tight')
+    plt.savefig(OUT / 'confusion.pdf', bbox_inches='tight', metadata=DETERMINISTIC)
     plt.close()
     print('  confusion.pdf')
 
